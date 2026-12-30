@@ -1,0 +1,43 @@
+{
+  "name": "dsh-pet-browser-awareness",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Read the active Chrome or Edge tab title, URL, and selected text on demand during dsh-pet chats.",
+  "license": "MIT",
+  "icon": "./icon.svg",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "bridge.js",
+    "context.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "locale",
+    "docs",
+    "extension",
+    "scripts",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "configure-token": "node scripts/configure-token.mjs",
+    "test": "node --test tests/bridge.test.mjs tests/context.test.mjs tests/plugin.test.mjs",
+    "verify-upload": "node scripts/verify-upload-ready.mjs",
+    "pack:extension": "python scripts/pack-extension.py"
+  }
+}

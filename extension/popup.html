@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>DSH Pet 浏览器桥接</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>DSH Pet 浏览器桥接</h1>
+      <label class="switch-row">
+        <span>
+          <strong>允许桌宠按需读取当前页</strong>
+          <small>仅在和桌宠聊天时读取标题、网址和选中文字</small>
+        </span>
+        <input id="enabled" type="checkbox" role="switch" aria-label="允许桌宠按需读取当前页" />
+      </label>
+      <p id="status" class="status" data-ok="unknown">正在检查…</p>
+      <p class="note">
+        扩展只连接本机 <code>127.0.0.1:7341</code>，不会把页面发送到其它服务器。页面内容会随桌宠对话交给桌宠使用的模型；浏览敏感页面时可在这里暂停。
+      </p>
+    </main>
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>

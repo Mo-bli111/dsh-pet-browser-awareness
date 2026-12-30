@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "桌宠浏览器感知",
+    "description": "在聊天时按需读取 Chrome 或 Edge 当前标签页的标题、网址和选中文字，作为 dsh-pet 桌宠的对话背景。需要配合配套的浏览器扩展使用。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

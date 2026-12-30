@@ -1,0 +1,13 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dsh-pet-browser-awareness-mark" x1="18" y1="7" x2="18" y2="29" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7AC2FF"/>
+      <stop offset="1" stop-color="#4A65E8"/>
+    </linearGradient>
+  </defs>
+  <rect x="4.75" y="6.75" width="26.5" height="22.5" rx="5" stroke="url(#dsh-pet-browser-awareness-mark)" stroke-width="2.5"/>
+  <path d="M5.5 12.5H30.5" stroke="url(#dsh-pet-browser-awareness-mark)" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="8.7" cy="9.75" r="0.85" fill="#5B8FF5"/>
+  <path d="M11.5 19.5C13.2 16.8 15.7 15.2 18 15.2C20.3 15.2 22.8 16.8 24.5 19.5C22.8 22.2 20.3 23.8 18 23.8C15.7 23.8 13.2 22.2 11.5 19.5Z" stroke="url(#dsh-pet-browser-awareness-mark)" stroke-width="2.1" stroke-linejoin="round"/>
+  <circle cx="18" cy="19.5" r="2.6" fill="url(#dsh-pet-browser-awareness-mark)"/>
+</svg>

@@ -1,0 +1,97 @@
+:root {
+  color-scheme: light dark;
+  font-family: "Segoe UI", system-ui, -apple-system, "Microsoft YaHei", sans-serif;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f6f8fc;
+  color: #172033;
+}
+main {
+  padding: 16px;
+}
+h1 {
+  margin: 0 0 12px;
+  font-size: 16px;
+  font-weight: 650;
+}
+.switch-row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 12px;
+  border: 1px solid #d6deea;
+  border-radius: 10px;
+  background: #ffffff;
+}
+.switch-row span {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.switch-row strong {
+  font-size: 13px;
+}
+.switch-row small {
+  color: #5b6475;
+  font-size: 11px;
+  line-height: 1.4;
+}
+input[role="switch"] {
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+  accent-color: #4668e8;
+}
+.status {
+  margin: 12px 2px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #5b6475;
+}
+.status[data-ok="true"] {
+  color: #1d7a45;
+}
+.status[data-ok="false"] {
+  color: #9a5b12;
+}
+.note {
+  margin: 0;
+  font-size: 11px;
+  line-height: 1.55;
+  color: #6a7385;
+}
+code {
+  font-size: 11px;
+  padding: 1px 4px;
+  border-radius: 4px;
+  background: #e9eef7;
+  color: #3d4c66;
+}
+@media (prefers-color-scheme: dark) {
+  body {
+    background: #1c2028;
+    color: #eef2fa;
+  }
+  .switch-row {
+    background: #252a34;
+    border-color: #3c4352;
+  }
+  .switch-row small,
+  .status,
+  .note {
+    color: #aeb7c8;
+  }
+  .status[data-ok="true"] {
+    color: #7bdc9f;
+  }
+  .status[data-ok="false"] {
+    color: #f0b45f;
+  }
+  code {
+    background: #333a48;
+    color: #cdd8ee;
+  }
+}

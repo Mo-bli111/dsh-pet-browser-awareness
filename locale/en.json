@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Pet browser awareness",
+    "description": "Lets a dsh-pet desktop pet see the active Chrome or Edge tab's title, URL, and selected text on demand when you chat with it. Requires the companion browser extension.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,6 @@
+- insert:
+    - id: dsh-pet-browser-awareness
+      name: dsh-pet-browser-awareness
+      config:
+        port: 7341
+        requestTimeoutMs: 2500
